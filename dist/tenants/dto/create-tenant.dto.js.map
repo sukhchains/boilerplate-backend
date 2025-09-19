@@ -1,0 +1,1 @@
+{"version":3,"file":"create-tenant.dto.js","sourceRoot":"","sources":["../../../src/tenants/dto/create-tenant.dto.ts"],"names":[],"mappings":";;;;;;;;;;;;AAAA,6CAA8C;AAE9C,MAAa,eAAe;IAO1B,IAAI,CAAS;CACd;AARD,0CAQC;AADC;IANC,IAAA,qBAAW,EAAC;QACX,WAAW,EAAE,oBAAoB;QACjC,OAAO,EAAE,kBAAkB;QAC3B,SAAS,EAAE,CAAC;QACZ,SAAS,EAAE,GAAG;KACf,CAAC;;6CACW"}

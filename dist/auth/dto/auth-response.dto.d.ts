@@ -1,0 +1,10 @@
+export declare class AuthResponseDto {
+    access_token: string;
+    token_type: string;
+    expires_in: number;
+    user: {
+        userId: string;
+        username: string;
+        roles: string[];
+    };
+}
